@@ -11,4 +11,7 @@
 # arra=[22,33,44,55,66,23,53,74]
 # for x in arra:
 #     if x>x+1
-    x+1=x
+    # x+1=x
+
+
+    # new change 1
